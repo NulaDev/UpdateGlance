@@ -2,6 +2,8 @@
 
 A KDE Plasma 6 widget for Arch-based Linux distributions that shows waiting repository and AUR updates, and can install the repository ones.
 
+<img src="screenshots/UpdateGlance.png" alt="UpdateGlance screenshot" width="459">
+
 ## Features
 
 - Update count in the panel or system tray, checked every 1, 3, 6 or 24 hours
