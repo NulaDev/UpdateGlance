@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "NulaDev" }],
+        "Category": "System Information",
+        "Description": "Shows waiting repo and AUR updates",
+        "EnabledByDefault": true,
+        "Icon": "system-software-update",
+        "Id": "com.nuladev.updateglance",
+        "License": "GPL-3.0-or-later",
+        "Name": "UpdateGlance",
+        "Version": "1.5.0",
+        "Website": "https://github.com/NulaDev/UpdateGlance"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "SystemServices"
+}
